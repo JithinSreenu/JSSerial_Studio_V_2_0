@@ -1,0 +1,15 @@
+# Electron dependencies & build outputs
+desktop/node_modules/
+dist/
+*.blockmap
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
